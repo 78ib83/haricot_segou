@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SymplexM - Gestion Haricot Ségou</title>
+  </head>
+  <body>
+    <header>
+      <span><img src="logo.png" alt=""></span>
+      <nav>
+        <ul>
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#">Stock</a></li>
+          <li><a href="#">Ventes</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Tableau de Bord - Stock Haricot</h2>
+        <p>Bienvenue, Ibrahim. Voici l'état de votre stock aujourd'hui.</p>
+
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Produit</th>
+              <th>Quantité (Sacs)</th>
+              <th>Prix Unitaire (FCFA)</th>
+              <th>Date d'arrivée</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Haricot Blanc</td>
+              <td>50</td>
+              <td>45 000</td>
+              <td>12/05/2026</td>
+              <td><button>Modifier</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h3>Ajouter une nouvelle entrée</h3>
+        <form>
+          <label for="produit">Nom du produit :</label>
+          <input
+            type="text"
+            id="produit"
+            name="produit"
+            placeholder="Ex: Haricot Rouge"
+          />
+
+          <label for="quantite">Quantité :</label>
+          <input type="number" id="quantite" name="quantite" />
+          <label for="categorie">Catégorie</label>
+          <select name="categorie" id="categorie">
+            <option>Catégorie</option>
+            <option value="gros">Gros</option>
+            <option value="detail">Détail</option>
+          </select>
+          <button type="submit">Enregistrer en Stock</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 SymplexM - Contact : +223 83 17 13 42</p>
+    </footer>
+  </body>
+</html>
